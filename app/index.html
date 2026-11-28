@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Japan in Figures — Japan's official statistics, made readable: population, economy, jobs, prices, regions and the full data tables, each figure with its source and year.">
+<title>Japan in Figures — Japan's statistics, made readable</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">
+      <svg class="brand-mark" width="44" height="44" viewBox="0 0 44 44" role="img" aria-label="Japan in Figures mark">
+        <circle cx="22" cy="22" r="21" fill="#bc002d"/>
+        <rect x="12" y="26" width="4.5" height="7" fill="#fff"/>
+        <rect x="19.75" y="20" width="4.5" height="13" fill="#fff"/>
+        <rect x="27.5" y="13" width="4.5" height="20" fill="#fff"/>
+      </svg>
+      <span>
+        <span class="brand-name">Japan <em>in Figures</em></span>
+        <span class="brand-sub" style="display:block">日本 の 統計 · Independent guide</span>
+      </span>
+    </a>
+    <div class="search-wrap">
+      <label for="site-search" style="position:absolute;left:-9999px">Search statistics</label>
+      <input id="site-search" type="search" placeholder="Search indicators, pages, prefectures…" autocomplete="off" aria-label="Search statistics">
+      <div class="search-results" id="search-results" role="listbox" aria-label="Search results"></div>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/" data-route="home">Home</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/labour" data-route="labour">Labour</a>
+      <a href="#/prices" data-route="prices">Prices</a>
+      <a href="#/regions" data-route="regions">Regions</a>
+      <a href="#/data" data-route="data">Data explorer</a>
+      <a href="#/about" data-route="about">Sources &amp; methods</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="wrap" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav aria-label="Footer navigation">
+      <a href="#/">Home</a><a href="#/economy">Economy</a><a href="#/population">Population</a>
+      <a href="#/labour">Labour</a><a href="#/prices">Prices</a><a href="#/regions">Regions</a>
+      <a href="#/data">Data explorer</a><a href="#/about">Sources &amp; methods</a>
+    </nav>
+    <p><strong>Japan in Figures</strong> is an independent guide to Japan&rsquo;s public statistics. It is not affiliated
+    with the Statistics Bureau of Japan or any government agency. Every figure on this site names its source and year;
+    sources may revise their figures, and the latest release always wins. Figures checked 28 November 2026.</p>
+    <p>Built as a static site: no account, no tracking, no network requests beyond these files.</p>
+  </div>
+</footer>
+</body>
+</html>
